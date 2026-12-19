@@ -1,4 +1,4 @@
-<h1 align="center">Oumar Bah Touré</h1>
+<h1 align="center">Oumar BAH TOURE</h1>
 
 <p align="center">
   <strong>Software & AI Engineer</strong><br>
