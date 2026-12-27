@@ -108,7 +108,7 @@ Plus de 7 500 lancements sur 67 ans modélisés en schéma en étoile, KPI en DA
 **Bases de données** : PostgreSQL, Redis, SQLite, Supabase, Prisma, Flyway<br>
 **Big Data et BI** : Hadoop, Spark, Hive, Power BI, DAX, modélisation de données<br>
 **IA et ML** : TensorFlow, Keras, TensorFlow Lite, llama.cpp, NLP, vision par ordinateur, LangChain, LangGraph, RAG, MCP et Code Mode, orchestration d'agents, prompt engineering<br>
-**DevOps et qualité** : Docker, GitHub Actions, Nginx, Caddy, Kafka, Prometheus, Grafana, Resilience4j, Azure, Vercel, Pytest, JUnit, Testcontainers<br>
+**DevOps et qualité** : Docker, GitHub Actions, Nginx, Caddy, Prometheus, Grafana, Resilience4j, Azure, Vercel, Pytest, JUnit, Testcontainers, ArchUnit, Trivy, Semgrep<br>
 **Outils IA** : Claude Code, GitHub Copilot, Google Antigravity<br>
 **En apprentissage** : LangGraph, Kubernetes, cloud computing, sécurité des systèmes d'information
 
