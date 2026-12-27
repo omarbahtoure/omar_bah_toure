@@ -23,7 +23,7 @@ Curieux, autodidacte et sociable, je suis en apprentissage continu. J'ai un fort
 | Domaine | En pratique |
 |---|---|
 | **Développement full-stack web et mobile** | APIs REST, GraphQL et gRPC, microservices Spring Boot, .NET et Django, interfaces React, Next.js, Angular et Flutter |
-| **DevOps** | Docker, CI/CD avec GitHub Actions, Nginx, observabilité avec Prometheus et Grafana, déploiement sur Vercel |
+| **DevOps** | Docker, CI/CD avec GitHub Actions, Nginx, observabilité avec Prometheus et Grafana, déploiement sur Azure et Vercel |
 | **MLOps** | Quantification et compression de modèles, déploiement sur mobile, mesure des performances en conditions réelles, télémétrie |
 | **ML, Deep Learning, IA agentique et RAG** | NLP, vision par ordinateur, LLM embarqués, agents IA avec MCP et Code Mode, LangChain, LangGraph, Spring AI, RAG |
 | **Big Data et BI** | Écosystème Hadoop (Spark, Hive), modélisation en étoile, tableaux de bord Power BI et DAX |
@@ -62,6 +62,10 @@ Plateforme publique qui génère en moins de 3 minutes un CV ciblé pour une off
 <sub>React · Vite · Gemini · Vercel</sub>
 
 ### Back-end et architectures distribuées
+
+**[Tabib : plateforme de téléconsultation](https://tabib-ma-18207.spaincentral.cloudapp.azure.com)** ([code](https://github.com/tabib-ma/tabib-platform))<br>
+Plateforme de téléconsultation médicale pour le Maroc, réalisée en binôme et déployée en production sur Azure. Un assistant IA oriente le patient vers la bonne spécialité (détection des urgences avant tout appel au modèle, question anonymisée, aucun diagnostic), puis il réserve un créneau auprès d'un médecin vérifié et rejoint la visio depuis son navigateur. Cinq microservices derrière une API Gateway Spring Cloud, une base PostgreSQL par service, événements Kafka avec outbox transactionnelle, double réservation rendue impossible, JWT RS256 et motif de consultation chiffré en AES-GCM. CI/CD GitHub Actions avec ArchUnit, Testcontainers, Trivy, Semgrep et gitleaks, déploiement après approbation avec rollback automatique. 28 décisions d'architecture documentées.<br>
+<sub>Java 25 · Spring Boot 4.2 · Spring Cloud · Kafka · PostgreSQL · React · TypeScript · Docker · Azure</sub>
 
 **[HubEats : plateforme de livraison de restauration](https://github.com/omarbahtoure/HubEats)**<br>
 Marketplace de livraison construite sur 9 microservices (Spring Cloud Gateway, Eureka, RabbitMQ) : suivi en temps réel par WebSocket, résilience avec Resilience4j, observabilité avec Prometheus et Grafana, le tout conteneurisé. Ce dépôt contient le back-office React ; le [service d'identité](https://github.com/omarbahtoure/restaurant-identity-service) (JWT RS256, contrôle d'accès par rôles, base dédiée) est public, l'API et l'application mobile Flutter sont privées.<br>
@@ -104,7 +108,7 @@ Plus de 7 500 lancements sur 67 ans modélisés en schéma en étoile, KPI en DA
 **Bases de données** : PostgreSQL, Redis, SQLite, Supabase, Prisma, Flyway<br>
 **Big Data et BI** : Hadoop, Spark, Hive, Power BI, DAX, modélisation de données<br>
 **IA et ML** : TensorFlow, Keras, TensorFlow Lite, llama.cpp, NLP, vision par ordinateur, LangChain, LangGraph, RAG, MCP et Code Mode, orchestration d'agents, prompt engineering<br>
-**DevOps et qualité** : Docker, GitHub Actions, Nginx, Prometheus, Grafana, Resilience4j, Azure, Vercel, Pytest, JUnit, Testcontainers<br>
+**DevOps et qualité** : Docker, GitHub Actions, Nginx, Caddy, Kafka, Prometheus, Grafana, Resilience4j, Azure, Vercel, Pytest, JUnit, Testcontainers<br>
 **Outils IA** : Claude Code, GitHub Copilot, Google Antigravity<br>
 **En apprentissage** : LangGraph, Kubernetes, cloud computing, sécurité des systèmes d'information
 
